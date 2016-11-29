@@ -40,7 +40,7 @@
 >GitHub의 username을 적고 대화상자에 패스워드를 입력한다.   
  
 ![이미지](https://github.com/shin930829/image/blob/master/img/18.GIF)  
->https://github.com/shin930829/chat-server에 chat-server2 브랜치가 push되었다.    
+><https://github.com/shin930829/chat-server>에 chat-server2 브랜치가 push되었다.    
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/19.GIF)  
 >push된 chat-server2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.  
