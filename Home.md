@@ -17,6 +17,7 @@
 >그러면 종찬이의 chat-server와 chat-client저장소로부터 나의 GitHub저장소로 fork된다.
 > - <https://github.com/shin930829/chat-server>  
 > - <https://github.com/shin930829/chat-client>  
+![이미지](https://github.com/shin930829/image/blob/master/img/15.GIF)
 
 ##2. server 채팅 프로그램
 >로컬 저장소를 만들 디렉터리에 clone을 하여 명시된 리모트 저장소의 데이터를 모두 받아온다.  
