@@ -126,12 +126,37 @@
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF) 
 ##4. 분석 기능
->소스코드를 분석하고 주석을 달았다.
+>소스코드를 분석하고 주석을 달았다.  
+
 >Server.java파일
 ![이미지](https://github.com/shin930829/image/blob/master/30.GIF)  
 
->Client.java파일
+>Client.java파일  
 ![이미지](https://github.com/shin930829/image/blob/master/31.GIF)  
 
 ##5. 새로운 기능
+>###최재현
+>각각의 버튼 선언 후 버튼 클릭 액션시 배경화면을 repaint 하여 각각의 모드별로 이미지 변경
+```sh
+else if(e.getSource()==backgnd3_btn)  
+      {
+         main_img=new ImageIcon("3.jpg");
+         contentPane.repaint();
+      }
+      else if(e.getSource()==backgnd2_btn)
+      {
+         main_img=new ImageIcon("2.jpg");
+         contentPane.repaint();
+      }
+      else if(e.getSource()==backgnd1_btn)
+      {
+         main_img=new ImageIcon("1.jpg");
+         contentPane.repaint();
+      }
+      else if(e.getSource()==return_btn)
+      {
+         main_img=new ImageIcon("main_sheet.jpg");
+         contentPane.repaint();
+      }
+```
 
