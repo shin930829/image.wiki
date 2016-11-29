@@ -25,23 +25,23 @@
 >생성된 디렉터리에 fork된 파일들이 있는 것을 확인한다.  
 >chat-server2브랜치를 새로 만들고 HEAD를 이동시킨다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/16.GIF)
-![이미지](https://github.com/shin930829/image/blob/master/img/16-2.GIF)
->로컬 저장소에 수정한 Server.java파일을 복사한다.  
-![이미지](https://github.com/shin930829/image/blob/master/img/17-2.GIF)
->git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.  
->Add로 추가된 Server.java파일을 커밋메시지 "Added comment entirely"와 함께 커밋한다.  
->log명령어로 커밋 히스토리를 확인한다.  
-![이미지](https://github.com/shin930829/image/blob/master/img/17.GIF)
->로컬의 커밋된 데이터를 리모트 저장소에 업로드가 되도록 push한다.  
->GitHub의 username을 적고 대화상자에 패스워드를 입력한다.  
-![이미지](https://github.com/shin930829/image/blob/master/img/18.GIF)
->https://github.com/shin930829/chat-server에 chat-server2 브랜치가 push되었다.  
-![이미지](https://github.com/shin930829/image/blob/master/img/19.GIF)
->push된 chat-server2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.
-![이미지](https://github.com/shin930829/image/blob/master/img/20.GIF)
->Pull request을 위해 코멘트를 간단하게 작성한 후 Create pull request버튼을 클릭한다. 
-![이미지](https://github.com/shin930829/image/blob/master/img/21.GIF)
->종찬이의 chat-server저장소에 코멘트와 함께 pull request 되었다.
-![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)
+![이미지](https://github.com/shin930829/image/blob/master/img/16.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/img/16-2.gif)  
+>로컬 저장소에 수정한 Server.java파일을 복사한다.    
+![이미지](https://github.com/shin930829/image/blob/master/img/17-2.gif)  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Added comment entirely"와 함께 커밋한다.    
+>log명령어로 커밋 히스토리를 확인한다.    
+![이미지](https://github.com/shin930829/image/blob/master/img/17.GIF)  
+>로컬의 커밋된 데이터를 리모트 저장소에 업로드가 되도록 push한다.    
+>GitHub의 username을 적고 대화상자에 패스워드를 입력한다.    
+![이미지](https://github.com/shin930829/image/blob/master/img/18.GIF)  
+>https://github.com/shin930829/chat-server에 chat-server2 브랜치가 push되었다.    
+![이미지](https://github.com/shin930829/image/blob/master/img/19.GIF)  
+>push된 chat-server2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.  
+![이미지](https://github.com/shin930829/image/blob/master/img/20.GIF)  
+>Pull request을 위해 코멘트를 간단하게 작성한 후 Create pull request버튼을 클릭한다.   
+![이미지](https://github.com/shin930829/image/blob/master/img/21.GIF)  
+>종찬이의 chat-server저장소에 코멘트와 함께 pull request 되었다.  
+![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)  
 >그럼
