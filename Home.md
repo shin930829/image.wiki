@@ -241,7 +241,6 @@ public byte[] xor( byte[] data)
 				   key = key_generate();
 				   // 11-28 JC 추가 : xor_vc에 저장시켜 새로유저가 들어올 때 키를 나눠준다.
 				   key_vc.add(key);
-				   
 				   send_Message("CreateRoom/"+message);
 				   send_Message(key);
 				   System.out.println(" new_room.BroadCast_Room");
