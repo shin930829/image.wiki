@@ -167,18 +167,16 @@
 public byte[] xor( byte[] data)
    {
       byte []key = xor.getBytes();
-      
       final int orgLength = data.length;  
       final int keyLength = key.length; 
-      \//XOR 연산
+      //XOR 연산
       final byte[] converted = new byte[orgLength];  
       for ( int i = 0 , j = 0 ; i < orgLength ; i++ , j++ )  
       {  
        converted[ i ] = ( byte ) ( data[ i ] ^ key[ j ] );  
        j = (j < keyLength - 1 ? j : 0);
-       \//j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
+       //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
       }
-     
       return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
       }
 ```  
@@ -194,6 +192,7 @@ public byte[] xor( byte[] data)
            send_message("Chatting/"+My_Room+"/"+encryption);
            message_tf.setText(" ");
            message_tf.requestFocus();
+}
 ```  
 >**Client – 채팅메세지를 받으면 복호화**  
 ```sh
@@ -248,7 +247,6 @@ public byte[] xor( byte[] data)
 				   System.out.println(" new_room.BroadCast_Room");
 				   new_room.BroadCast_Room("Notice/< 알림/******* "+message
 +"방을 개설하였습니다 ******* >");
-				   
 				   BroadCast("New_Room/"+message);
 			   }
 ```
