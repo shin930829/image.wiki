@@ -95,28 +95,31 @@
 >git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
 >Add로 추가된 Server.java파일을 커밋메시지 "Expanded a func of menu-bar"와 함께 커밋한다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/6-2.gif)  
+![이미지](https://github.com/shin930829/image/blob/master/img/6-2.GIF)  
 >**마지막번째 커밋**  
 >git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
 >Add로 추가된 Server.java파일을 커밋메시지 "Save a pic to the chat-room"와 함께 커밋한다.  
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/7.GIF)  
+>log명령어와 함께 사용된--oneline옵션은 각 커밋들의 메세지와 체크섬만 한 줄씩 출력된다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/8.GIF)
 >로컬의 커밋된 데이터를 리모트 저장소에 업로드가 되도록 push한다.    
 >GitHub의 username을 적고 대화상자에 패스워드를 입력한다.   
  
-![이미지](https://github.com/shin930829/image/blob/master/img/18.GIF)  
-><https://github.com/shin930829/chat-server>에 chat-server2 브랜치가 push되었다.    
+![이미지](https://github.com/shin930829/image/blob/master/img/9.GIF)  
+><https://github.com/shin930829/chat-client>에 chat-client2 브랜치가 push되었다.    
 
-![이미지](https://github.com/shin930829/image/blob/master/img/19.GIF)  
->push된 chat-server2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.  
+![이미지](https://github.com/shin930829/image/blob/master/img/11.GIF)  
+>push된 chat-client2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/20.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/img/12.GIF)  
 >Pull request을 위해 코멘트를 간단하게 작성한 후 Create pull request버튼을 클릭한다.   
 
-![이미지](https://github.com/shin930829/image/blob/master/img/21.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/img/13.GIF)  
 >종찬이의 chat-server저장소에 코멘트와 함께 pull request 되었다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/img/14.GIF)  
 >그럼 종찬이는 pull request된 것을 받아들여 Merge한다.  
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF) 
