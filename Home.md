@@ -321,8 +321,123 @@ public byte[] xor( byte[] data)
 ```sh
 >**Server**
 >###이경화
->**Client**  
->
+>**Client - 메뉴바추가** 
+>메뉴바삽입하여 이벤트와 연결 
 ```sh
+      this.setJMenuBar(bar);
+      bar.add(menu_talk);
+       menu_talk.add(talkOpen);
+       menu_talk.add(talkSave);
+       menu_talk.add(itemExit);
+       bar.add(menu_img);
+       menu_img.add(picsOpen);
+       menu_img.add(picsSave);
+       bar.add(menu_pics);
+       menu_pics.add(bg1);
+       menu_pics.add(bg2);
+       menu_pics.add(bg3);
 ```
-
+>**Client - 리스트 인덱스의 수 출력** 
+>현재 채팅중인 인원과 채팅방의 수를 출력 
+```sh
+      send_message(id);
+      user_list.add(id);
+      User_list.setListData(user_list);
+      lbNewlabel.setText("전체접속자("+(User_list.getLastVisibleIndex()+1)+")");
+      lblNewLabel_1.setText("채팅방목록("+(Room_list.getLastVisibleIndex()+1)+")");
+```
+>**Client - 텍스트파일 Input** 
+>저장했던 대화를 textpanel(현재 채팅방)로 불러들인다.
+```sh
+      else if(e.getSource()==talkOpen){
+         System.out.println("불러오기!!"); 
+         FileDialog fd=new FileDialog(this, "대화 불러오기", FileDialog.LOAD);
+          fd.show();
+          String dir=fd.getDirectory();
+          String file=fd.getFile();
+          if(dir==null||file==null) return;
+          try{
+              FileReader fr=new FileReader(dir+file);
+              BufferedReader br=new BufferedReader(fr);
+              while(true){
+                  String data="";
+                  data=br.readLine();
+                  if(data==null)break;
+                  document.insertString(document.getLength(), data+"\n", labelStyle);
+                  scrollPane.getVerticalScrollBar().setValue(scrollPane.getVerticalScrollBar().getMaximum());
+              }
+          }catch(Exception e1){  }
+      }
+```
+>**Client - 텍스트파일 Output** 
+>textpanel(현재 채팅방)에 있는 대화내용을 저장한다.
+```sh
+     else if(e.getSource()==talkSave){
+         System.out.println("저장!!");
+         FileDialog fd=new FileDialog(this, "대화 저장", FileDialog.SAVE);
+          fd.show();
+          String dir=fd.getDirectory();
+          String file=fd.getFile();
+          if(dir==null||file==null) return;
+          f=new File(dir+file);
+          try{ 
+             PrintWriter pw=new PrintWriter(f);
+             pw.println(textPane.getText());
+              pw.close();
+              document.insertString(document.getLength(), "대화가 저장되었습니다.\n", labelStyle);
+              System.out.println("대화내용이 저장되었습니다.\n");
+          }catch(Exception e1){  }
+      } 
+```
+>**Client - 이미지파일 Output** 
+>textpanel(현재 채팅방)에 있는 이미지파일을 PC에 저장한다.
+```sh
+      else if(e.getSource()==picsSave){
+          System.out.println("저장!!");
+          FileDialog fd=new FileDialog(this, "대화 저장", FileDialog.SAVE);
+           fd.show();
+           String dir=fd.getDirectory();
+           String file=fd.getFile();
+           if(dir==null||file==null) return;
+           f=new File(dir+file);
+           try{
+        	   ImageIO.write(img, "png",f);
+               document.insertString(document.getLength(), "사진이 저장되었습니다.\n", labelStyle);
+               System.out.println("사진이 저장되었습니다.\n");
+           }catch(Exception e1){ 
+        	   e1.printStackTrace();
+           }
+       } 
+```
+>**Client - 이미지파일 Input** 
+>주고받을 이미지파일을 textpanel(현재 채팅방)로 불러들인다.
+```sh
+     else if(e.getSource()==picsOpen){
+          System.out.println("불러오기!!"); 
+          FileDialog fd=new FileDialog(this, "대화 불러오기", FileDialog.LOAD);
+           fd.show();
+           dir1=fd.getDirectory();
+           file1=fd.getFile();
+           f=new File(dir1+file1);
+           try {
+			img=ImageIO.read(f);
+		} catch (IOException e1) {
+			e1.printStackTrace();
+		}
+           if(dir1==null||file1==null) return;
+        // 메세지 콘텐츠 삽입
+    	   try {
+    		   //시간 출력 - 이경화
+    		   Date date=new Date();
+    		   document.insertString(document.getLength(), "\n["+date+"]\n", labelStyle);
+    	        //textPane.setText(textPane.getText()+"\n["+date+"]\n");
+    	    	icon = new ImageIcon(dir1+file1);
+    	        label = new JLabel(icon);
+    	        StyleConstants.setComponent(labelStyle, label);
+    	        document.insertString(document.getLength(), "\n", labelStyle);
+    	        scrollPane.getVerticalScrollBar().setValue(scrollPane.getVerticalScrollBar().getMaximum());
+    	   } catch (BadLocationException badLocationException) {
+    	      System.err.println("Oops");
+    	   }
+       }
+```
