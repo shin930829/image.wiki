@@ -5,7 +5,7 @@
 >발표자 : 이경화      
 
 
-##선정된 오픈소스
+##1.선정된 오픈소스
 > - <https://github.com/FluffyCatFoot/chat-server>  
 > - <https://github.com/FluffyCatFoot/chat-client>  
 
@@ -18,8 +18,7 @@
 > - <https://github.com/shin930829/chat-server>  
 > - <https://github.com/shin930829/chat-client>  
 
-##server 채팅 프로그램
-###Git과 GitHub사용하기
+##2.server 채팅 프로그램
 >로컬 저장소를 만들 디렉터리에 clone을 하여 명시된 리모트 저장소의 데이터를 모두 받아온다.  
 >이 때, 디렉터리명을 명시하지 않아 리모트 저장소의 디렉터리명과 동일하게 만들어진다.  
 >생성된 디렉터리에 fork된 파일들이 있는 것을 확인한다.  
@@ -54,4 +53,14 @@
 ![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)  
 >그럼 종찬이는 pull request된 것을 받아들여 Merge한다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF) 
+##3.client 채팅 프로그램
+
+##4.분석 기능
+>소스코드를 분석하고 경화가 주석을 달았다.
+>Server.java파일
+![이미지](https://github.com/shin930829/image/blob/master/img/30.GIF) 
+>Client.java파일
+![이미지](https://github.com/shin930829/image/blob/master/img/31.GIF)  
+
+##5.새로운 기능
