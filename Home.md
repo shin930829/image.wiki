@@ -250,7 +250,7 @@ public byte[] xor( byte[] data)
 			   }
 ```
 >###서재혁
->**Client - 회원정보 true, false 체크하는 함수 **  
+>**Client - 회원정보 true, false 체크하는 함수**  
 >최초 패킷 전송후에 가입 혹은 로그인 성공여부 메세지를 읽어온다.
 ```sh
     private boolean readCheck(){
