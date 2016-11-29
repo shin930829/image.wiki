@@ -162,7 +162,7 @@
 ```
 >###전종찬
 >**Client**  
->바이트로 전환된 문자열과 서버에게 전달받은 키값을 바이트로 바꾼 값과 xor 연산
+>바이트로 전환된 문자열과 서버에게 전달받은 키값을 바이트로 바꾼 값과 xor 연산  
 ```sh
 public byte[] xor( byte[] data)
    {
@@ -180,9 +180,9 @@ public byte[] xor( byte[] data)
      
       return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
       }
-```
+```  
 >**Client – text를 입력받는 부분에서 암호화**  
->입력받은 메세지를 바이트로 전환하여 xor 함수에 전달 후 반환값은 다시 string 값으로 전환  
+>입력받은 메세지를 바이트로 전환하여 xor 함수에 전달 후 반환값은 다시 string 값으로 전환   
 >trim 함수를 통해 앞뒤공백을 제거해 오류가 나는 것을 막는다.  
 ```sh
 public byte[] xor( byte[] data)
@@ -193,7 +193,7 @@ public byte[] xor( byte[] data)
            send_message("Chatting/"+My_Room+"/"+encryption);
            message_tf.setText(" ");
            message_tf.requestFocus();
-```
+```  
 >**Client – 채팅메세지를 받으면 복호화**  
 ```sh
       else if(protocol.equals("Chatting"))
