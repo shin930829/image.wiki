@@ -175,7 +175,8 @@ public byte[] xor( byte[] data)
       for ( int i = 0 , j = 0 ; i < orgLength ; i++ , j++ )  
       {  
        converted[ i ] = ( byte ) ( data[ i ] ^ key[ j ] );  
-       j = (j < keyLength - 1 ? j : 0); //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
+       j = (j < keyLength - 1 ? j : 0);
+       //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
       }
      
       return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
@@ -220,7 +221,8 @@ public byte[] xor( byte[] data)
 				   if(r.Room_name.equals(message))
 				   {
 					   //새로운 사용자를 알림
-					   r.BroadCast_Room("Notice/< 알림/******* "+message+"방에 "+Nickname+"님이 입장하셨습니다 ******* >");
+					   r.BroadCast_Room("Notice/< 알림/******* "+message
++"방에 "+Nickname+"님이 입장하셨습니다 ******* >");
 					   //사용자 추가
 					   r.Add_User(this);
 					   send_Message("JoinRoom/"+message);
@@ -244,7 +246,8 @@ public byte[] xor( byte[] data)
 				   send_Message("CreateRoom/"+message);
 				   send_Message(key);
 				   System.out.println(" new_room.BroadCast_Room");
-				   new_room.BroadCast_Room("Notice/< 알림/******* "+message+"방을 개설하였습니다 ******* >");
+				   new_room.BroadCast_Room("Notice/< 알림/******* "+message
++"방을 개설하였습니다 ******* >");
 				   
 				   BroadCast("New_Room/"+message);
 			   }
