@@ -1,1 +1,1 @@
-![이미지](https://github.com/shin930829/image/tree/master/img/1.gif)
+![이미지](https://github.com/shin930829/image/blob/master/img/0.GIF)
