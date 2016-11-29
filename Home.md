@@ -1,7 +1,7 @@
 #Open Source Team Project
->I.L.P team
->이경화, 전종찬, 서재혁, 최재현
->발표자 : 이경화
+>I.L.P team  
+>이경화, 전종찬, 서재혁, 최재현  
+>발표자 : 이경화  
 
 
 
