@@ -249,3 +249,80 @@ public byte[] xor( byte[] data)
 				   BroadCast("New_Room/"+message);
 			   }
 ```
+>###서재혁
+>**Client - 회원정보 true, false 체크하는 함수 **  
+>최초 패킷 전송후에 가입 혹은 로그인 성공여부 메세지를 읽어온다.
+```sh
+    private boolean readCheck(){
+        try {
+           //check에 패킷을 저장
+           String check = dis.readUTF();
+           System.out.println("debug login 11 : ");
+           System.out.println("서버의 메세지 " + check);
+           if( check.equals("false") )
+              return false;
+           else 
+              return true;
+        } catch (IOException e2) {
+           e2.printStackTrace();
+        }
+        return true;
+     }
+```
+>**Client - 회원가입시 따로 처리하는 함수**  
+>회원가입기능일 경우에는 채팅방을 열면 안되기 때문에 회원가입 패킷만 전송하는 역할이다.
+```sh
+     private void NetworkJoin()
+     {
+        try {
+           socket = new Socket(ip,port);
+           if(socket != null)//정상적으로 소켓이 연결되었을 경우
+           {
+             ConnectionJoin();
+           }
+        } catch (UnknownHostException e) {//정상적으로 소켓이 연결되지 않았을 경우
+           JOptionPane.showMessageDialog(null,"연결 실패","알림",JOptionPane.INFORMATION_MESSAGE);
+        } catch (IOException e) {
+           JOptionPane.showMessageDialog(null,"연결 실패","알림",JOptionPane.INFORMATION_MESSAGE);
+        }
+```
+>**Client - 회원가입시 따로 처리하는 함수**  
+>서버 소켓과 연결한 후 최초 패킷 전송
+>최초패킷 : 텍스트 박스로부터 받아온 값을 회원가입을 할건지, 로그인 기능을 수행할 건지를 구분하기 위한 패킷
+```sh
+   private void ConnectionJoin() // 가입정보
+   {
+      try{
+      is = socket.getInputStream();
+      dis = new DataInputStream(is);
+      os = socket.getOutputStream();
+      dos = new DataOutputStream(os);
+      // 처음 접속시에 ID 전송
+      send_message(sendMassge);
+      dis.close();
+      dos.close();
+      }
+      catch(IOException e)
+      {
+         JOptionPane.showMessageDialog(null,"연결 실패","알림",JOptionPane.INFORMATION_MESSAGE);
+      } // Stream 설정 끝
+```
+>**Client**  
+>최초 패킷을 먼저 전송한 후에 서버로부터 true 또는 false를 수신받는다.
+```sh
+     if ( !readCheck() ){
+         JOptionPane.showMessageDialog(null,"아이디 혹은 패스워드가 잘못 됐습니다.","알림",JOptionPane.INFORMATION_MESSAGE);
+         System.exit(0);
+         System.out.println("debug login 6 : ");
+      }
+```
+>**Client**  
+>최초 패킷을 먼저 전송한 후에 서버로부터 true 또는 false를 수신받는다.
+```sh
+>**Server**
+>###이경화
+>**Client**  
+>
+```sh
+```
+
