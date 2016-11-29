@@ -136,9 +136,10 @@
 
 ##5. 새로운 기능
 >###최재현
+>**배경 이미지 변경 버튼 클릭 시**
 >각각의 버튼 선언 후 버튼 클릭 액션시 배경화면을 repaint 하여 각각의 모드별로 이미지 변경
 ```sh
-else if(e.getSource()==backgnd3_btn)  
+      else if(e.getSource()==backgnd3_btn)  
       {
          main_img=new ImageIcon("3.jpg");
          contentPane.repaint();
