@@ -55,11 +55,76 @@
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF) 
 ##3. client 채팅 프로그램
+>로컬 저장소를 만들 디렉터리에 clone을 하여 명시된 리모트 저장소의 데이터를 모두 받아온다.  
+>이 때, 디렉터리명을 명시하지 않아 리모트 저장소의 디렉터리명과 동일하게 만들어진다.  
+>생성된 디렉터리에 fork된 파일들이 있는 것을 확인한다.  
+>chat-client2브랜치를 새로 만들고 HEAD를 이동시킨다.  
 
+![이미지](https://github.com/shin930829/image/blob/master/img/1.GIF)  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/1-2.gif)  
+>로컬 저장소에 수정한 Client.java파일을 복사한다.    
+
+![이미지](https://github.com/shin930829/image/blob/master/img/2-2.gif)  
+>**첫번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Added comment entirely"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/2.GIF)  
+>**두번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Save and open contents for the chat"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/3.GIF)  
+>**세번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Added time-info"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/4.GIF)  
+>**네번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Open a pic to the chat-room"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/5.GIF)  
+>**다섯번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Added a func showing count of list index"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/6.GIF)  
+>**여섯번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Expanded a func of menu-bar"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/6-2.gif)  
+>**마지막번째 커밋**  
+>git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
+>Add로 추가된 Server.java파일을 커밋메시지 "Save a pic to the chat-room"와 함께 커밋한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/7.GIF)  
+>로컬의 커밋된 데이터를 리모트 저장소에 업로드가 되도록 push한다.    
+>GitHub의 username을 적고 대화상자에 패스워드를 입력한다.   
+ 
+![이미지](https://github.com/shin930829/image/blob/master/img/18.GIF)  
+><https://github.com/shin930829/chat-server>에 chat-server2 브랜치가 push되었다.    
+
+![이미지](https://github.com/shin930829/image/blob/master/img/19.GIF)  
+>push된 chat-server2브랜치를 Pull request하기 위해 New pull request버튼을 누른다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/20.GIF)  
+>Pull request을 위해 코멘트를 간단하게 작성한 후 Create pull request버튼을 클릭한다.   
+
+![이미지](https://github.com/shin930829/image/blob/master/img/21.GIF)  
+>종찬이의 chat-server저장소에 코멘트와 함께 pull request 되었다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)  
+>그럼 종찬이는 pull request된 것을 받아들여 Merge한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF) 
 ##4. 분석 기능
->소스코드를 분석하고 경화가 주석을 달았다.
+>소스코드를 분석하고 주석을 달았다.
 >Server.java파일
-![이미지](https://github.com/shin930829/image/blob/master/img/30.GIF) 
+![이미지](https://github.com/shin930829/image/blob/master/img/30.GIF)  
+
 >Client.java파일
 ![이미지](https://github.com/shin930829/image/blob/master/img/31.GIF)  
 
