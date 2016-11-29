@@ -170,13 +170,13 @@ public byte[] xor( byte[] data)
       
       final int orgLength = data.length;  
       final int keyLength = key.length; 
-      //XOR 연산
+      \//XOR 연산
       final byte[] converted = new byte[orgLength];  
       for ( int i = 0 , j = 0 ; i < orgLength ; i++ , j++ )  
       {  
        converted[ i ] = ( byte ) ( data[ i ] ^ key[ j ] );  
        j = (j < keyLength - 1 ? j : 0);
-       //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
+       \//j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
       }
      
       return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
