@@ -26,8 +26,10 @@
 >chat-server2브랜치를 새로 만들고 HEAD를 이동시킨다.  
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/16.GIF)  
+
 ![이미지](https://github.com/shin930829/image/blob/master/img/16-2.gif)  
 >로컬 저장소에 수정한 Server.java파일을 복사한다.    
+
 ![이미지](https://github.com/shin930829/image/blob/master/img/17-2.gif)  
 >git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
 >Add로 추가된 Server.java파일을 커밋메시지 "Added comment entirely"와 함께 커밋한다.    
@@ -50,4 +52,6 @@
 >종찬이의 chat-server저장소에 코멘트와 함께 pull request 되었다.  
 
 ![이미지](https://github.com/shin930829/image/blob/master/img/22.GIF)  
->그럼
+>그럼 종찬이는 pull request된 것을 받아들여 Merge한다.  
+
+![이미지](https://github.com/shin930829/image/blob/master/img/23.GIF)  
