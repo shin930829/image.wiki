@@ -17,6 +17,7 @@
 >그러면 종찬이의 chat-server와 chat-client저장소로부터 나의 GitHub저장소로 fork된다.
 > - <https://github.com/shin930829/chat-server>  
 > - <https://github.com/shin930829/chat-client>  
+
 ![이미지](https://github.com/shin930829/image/blob/master/img/15.GIF)
 
 ##2. server 채팅 프로그램
@@ -96,7 +97,7 @@
 >git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
 >Add로 추가된 Server.java파일을 커밋메시지 "Expanded a func of menu-bar"와 함께 커밋한다.  
 
-![이미지](https://github.com/shin930829/image/blob/master/img/6-2.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/6-2.GIF)  
 >**마지막번째 커밋**  
 >git이 추적하게 하거나 커밋을 위한 준비상태로 만들기 위해 state에 추가한다.    
 >Add로 추가된 Server.java파일을 커밋메시지 "Save a pic to the chat-room"와 함께 커밋한다.  
@@ -127,10 +128,10 @@
 ##4. 분석 기능
 >소스코드를 분석하고 주석을 달았다.
 >Server.java파일
-![이미지](https://github.com/shin930829/image/blob/master/img/30.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/30.GIF)  
 
 >Client.java파일
-![이미지](https://github.com/shin930829/image/blob/master/img/31.GIF)  
+![이미지](https://github.com/shin930829/image/blob/master/31.GIF)  
 
 ##5. 새로운 기능
 
