@@ -316,9 +316,6 @@ public byte[] xor( byte[] data)
          System.out.println("debug login 6 : ");
       }
 ```
->**Client**  
->최초 패킷을 먼저 전송한 후에 서버로부터 true 또는 false를 수신받는다.
-```sh
 >**Server**
 >###이경화
 >**Client - 메뉴바추가** 
