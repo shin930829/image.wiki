@@ -330,13 +330,11 @@ public byte[] xor( byte[] data)
             System.out.println("체크중 pw : " + pw);
             //filewriter를 이용한 info.txt 파일 생성
             FileWriter fw = new FileWriter("info.txt", true);
-
             // 파일안에 문자열 쓰기
             fw.write(id+" "+pw+"/\n");
             fw.flush();
             // 객체 닫기
             fw.close();
-
          } catch (IOException e) {
             System.err.println(e); // 에러가 있다면 메시지 출력
             System.exit(1);
@@ -364,7 +362,6 @@ public byte[] xor( byte[] data)
                }
             }
             System.out.println(list.get("test"));
-
             String getPw = list.get(id);
             in.close();
             if (getPw == null) {//pw가 null값이면 false 리턴
