@@ -165,96 +165,6 @@
 ![이미지](https://github.com/shin930829/image/blob/master/img/52.png)
 ![이미지](https://github.com/shin930829/image/blob/master/img/53.png)
 
-
->###전종찬
->**Client**  
->바이트로 전환된 문자열과 서버에게 전달받은 키값을 바이트로 바꾼 값과 xor 연산  
-```sh
-public byte[] xor( byte[] data)
-   {
-      byte []key = xor.getBytes();
-      final int orgLength = data.length;  
-      final int keyLength = key.length; 
-      //XOR 연산
-      final byte[] converted = new byte[orgLength];  
-      for ( int i = 0 , j = 0 ; i < orgLength ; i++ , j++ )  
-      {  
-       converted[ i ] = ( byte ) ( data[ i ] ^ key[ j ] );  
-       j = (j < keyLength - 1 ? j : 0);
-       //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
-      }
-      return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
-      }
-```  
->**Client – text를 입력받는 부분에서 암호화**  
->입력받은 메세지를 바이트로 전환하여 xor 함수에 전달 후 반환값은 다시 string 값으로 전환   
->trim 함수를 통해 앞뒤공백을 제거해 오류가 나는 것을 막는다.  
-```sh
-public byte[] xor( byte[] data)
-   {
-           System.out.println("debug input message : "+ message_tf.getText().trim());
-           encryption = new String(xor(message_tf.getText().trim().getBytes()));
-           System.out.println("debug encryption message : " + encryption);
-           send_message("Chatting/"+My_Room+"/"+encryption);
-           message_tf.setText(" ");
-           message_tf.requestFocus();
-}
-```  
->**Client – 채팅메세지를 받으면 복호화**  
-```sh
-      else if(protocol.equals("Chatting"))
-      {
-         System.out.println(" debug 2 ");
-         String msg = st.nextToken();
-         System.out.println(" debug 4 :"+ msg);
-         //복호화 하는 부분
-         decryption = new String(xor(msg.getBytes()));   
-         System.out.println("debug decryption message : " + decryption);
-         Chat_area.append(Message+" : "+decryption+"\n");
-         System.out.println(" debug 3 ");
-         scrollPane.getVerticalScrollBar().setValue(scrollPane.getVerticalScrollBar().getMaximum());
-      }
-```
->**Server – 키를 전달하는 기준**  
->- 방에 참가했을 때
-```sh
-                         else if(protocol.equals("JoinRoom"))
-		  	 {
-			   for(int i=0; i<room_vc.size(); i++)
-			   {
-				   RoomInfo r = (RoomInfo)room_vc.elementAt(i);
-				   if(r.Room_name.equals(message))
-				   {
-					   //새로운 사용자를 알림
-					   r.BroadCast_Room("Notice/< 알림/******* "+message
-+"방에 "+Nickname+"님이 입장하셨습니다 ******* >");
-					   //사용자 추가
-					   r.Add_User(this);
-					   send_Message("JoinRoom/"+message);
-					   send_Message(key);
-				   }
-			   }
-		   }
-```
->- 방을 생성 했을 때
-```sh
-                           if(RoomCh) //방을 만들 수 있을 때
-			   {
-				   Random random = new Random();
-				   RoomInfo new_room = new RoomInfo(message,this);
-				   room_vc.add(new_room); // 전체 방 벡터에 방을 추가
-				   // 11-28 JC 추가 : xor 랜덤 수를 생성하기
-				   key = key_generate();
-				   // 11-28 JC 추가 : xor_vc에 저장시켜 새로유저가 들어올 때 키를 나눠준다.
-				   key_vc.add(key);
-				   send_Message("CreateRoom/"+message);
-				   send_Message(key);
-				   System.out.println(" new_room.BroadCast_Room");
-				   new_room.BroadCast_Room("Notice/< 알림/******* "+message
-+"방을 개설하였습니다 ******* >");
-				   BroadCast("New_Room/"+message);
-			   }
-```
 >###서재혁
 >**Client - 회원정보 true, false 체크하는 함수**  
 >최초 패킷 전송후에 가입 혹은 로그인 성공여부 메세지를 읽어온다.
@@ -377,6 +287,97 @@ public byte[] xor( byte[] data)
          return false;
       }
 ```
+
+>###전종찬
+>**Client**  
+>바이트로 전환된 문자열과 서버에게 전달받은 키값을 바이트로 바꾼 값과 xor 연산  
+```sh
+public byte[] xor( byte[] data)
+   {
+      byte []key = xor.getBytes();
+      final int orgLength = data.length;  
+      final int keyLength = key.length; 
+      //XOR 연산
+      final byte[] converted = new byte[orgLength];  
+      for ( int i = 0 , j = 0 ; i < orgLength ; i++ , j++ )  
+      {  
+       converted[ i ] = ( byte ) ( data[ i ] ^ key[ j ] );  
+       j = (j < keyLength - 1 ? j : 0);
+       //j의 값이 pwd문자열의 길이보다 커질경우 0부터 시작 아닐경우는 j의 값을 갖는다.
+      }
+      return converted ; //byte배열인 code를 String으로 변환하여 반환한다.
+      }
+```  
+>**Client – text를 입력받는 부분에서 암호화**  
+>입력받은 메세지를 바이트로 전환하여 xor 함수에 전달 후 반환값은 다시 string 값으로 전환   
+>trim 함수를 통해 앞뒤공백을 제거해 오류가 나는 것을 막는다.  
+```sh
+public byte[] xor( byte[] data)
+   {
+           System.out.println("debug input message : "+ message_tf.getText().trim());
+           encryption = new String(xor(message_tf.getText().trim().getBytes()));
+           System.out.println("debug encryption message : " + encryption);
+           send_message("Chatting/"+My_Room+"/"+encryption);
+           message_tf.setText(" ");
+           message_tf.requestFocus();
+}
+```  
+>**Client – 채팅메세지를 받으면 복호화**  
+```sh
+      else if(protocol.equals("Chatting"))
+      {
+         System.out.println(" debug 2 ");
+         String msg = st.nextToken();
+         System.out.println(" debug 4 :"+ msg);
+         //복호화 하는 부분
+         decryption = new String(xor(msg.getBytes()));   
+         System.out.println("debug decryption message : " + decryption);
+         Chat_area.append(Message+" : "+decryption+"\n");
+         System.out.println(" debug 3 ");
+         scrollPane.getVerticalScrollBar().setValue(scrollPane.getVerticalScrollBar().getMaximum());
+      }
+```
+>**Server – 키를 전달하는 기준**  
+>- 방에 참가했을 때
+```sh
+                         else if(protocol.equals("JoinRoom"))
+		  	 {
+			   for(int i=0; i<room_vc.size(); i++)
+			   {
+				   RoomInfo r = (RoomInfo)room_vc.elementAt(i);
+				   if(r.Room_name.equals(message))
+				   {
+					   //새로운 사용자를 알림
+					   r.BroadCast_Room("Notice/< 알림/******* "+message
++"방에 "+Nickname+"님이 입장하셨습니다 ******* >");
+					   //사용자 추가
+					   r.Add_User(this);
+					   send_Message("JoinRoom/"+message);
+					   send_Message(key);
+				   }
+			   }
+		   }
+```
+>- 방을 생성 했을 때
+```sh
+                           if(RoomCh) //방을 만들 수 있을 때
+			   {
+				   Random random = new Random();
+				   RoomInfo new_room = new RoomInfo(message,this);
+				   room_vc.add(new_room); // 전체 방 벡터에 방을 추가
+				   // 11-28 JC 추가 : xor 랜덤 수를 생성하기
+				   key = key_generate();
+				   // 11-28 JC 추가 : xor_vc에 저장시켜 새로유저가 들어올 때 키를 나눠준다.
+				   key_vc.add(key);
+				   send_Message("CreateRoom/"+message);
+				   send_Message(key);
+				   System.out.println(" new_room.BroadCast_Room");
+				   new_room.BroadCast_Room("Notice/< 알림/******* "+message
++"방을 개설하였습니다 ******* >");
+				   BroadCast("New_Room/"+message);
+			   }
+```
+
 >###이경화
 >**Client - 메뉴바추가** 
 >메뉴바삽입하여 이벤트와 연결 
