@@ -322,7 +322,64 @@ public byte[] xor( byte[] data)
          System.out.println("debug login 6 : ");
       }
 ```
->**Server**
+>**Server - info.txt에 User값을 저장 **
+```sh
+      private boolean setUserInfo(String id, String pw) {
+         try {
+            System.out.println("체크중 id : " + id);
+            System.out.println("체크중 pw : " + pw);
+            //filewriter를 이용한 info.txt 파일 생성
+            FileWriter fw = new FileWriter("info.txt", true);
+
+            // 파일안에 문자열 쓰기
+            fw.write(id+" "+pw+"/\n");
+            fw.flush();
+            // 객체 닫기
+            fw.close();
+
+         } catch (IOException e) {
+            System.err.println(e); // 에러가 있다면 메시지 출력
+            System.exit(1);
+         }
+         return false;
+      }
+```
+>**Server - info.txt에서 정보 읽어와 User값과 비교 수행**
+```sh
+      private boolean isUserInfo(String id, String pw) {
+         try {
+            // Hash Set으로 info.txt의 id와 pw 매칭
+            BufferedReader in = new BufferedReader(new FileReader("info.txt"));
+            StringTokenizer tk = null;
+            StringTokenizer tkIDPW = null;
+            HashMap<String, String> list = new HashMap<>();
+            String s;
+            while ((s = in.readLine()) != null) {
+               tk = new StringTokenizer(s, "/");
+               String tmp = tk.nextToken();
+               System.out.println(tmp);
+               tkIDPW = new StringTokenizer(tmp, " ");
+               while (tkIDPW.hasMoreTokens()) {
+                  list.put(tkIDPW.nextToken(), tkIDPW.nextToken());
+               }
+            }
+            System.out.println(list.get("test"));
+
+            String getPw = list.get(id);
+            in.close();
+            if (getPw == null) {//pw가 null값이면 false 리턴
+               return false;
+            } else {
+               if (getPw.equals(pw))//pw가 같다면  true 리턴
+                  return true;
+            }
+         } catch (IOException e) {
+            System.err.println(e); // 에러가 있다면 메시지 출력
+            System.exit(1);
+         }
+         return false;
+      }
+```
 >###이경화
 >**Client - 메뉴바추가** 
 >메뉴바삽입하여 이벤트와 연결 
