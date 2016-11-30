@@ -160,6 +160,12 @@
          contentPane.repaint();
       }
 ```
+![이미지](https://github.com/shin930829/image/tree/master/img/50.png)
+![이미지](https://github.com/shin930829/image/tree/master/img/51.png)
+![이미지](https://github.com/shin930829/image/tree/master/img/52.png)
+![이미지](https://github.com/shin930829/image/tree/master/img/53.png)
+
+
 >###전종찬
 >**Client**  
 >바이트로 전환된 문자열과 서버에게 전달받은 키값을 바이트로 바꾼 값과 xor 연산  
@@ -438,3 +444,12 @@ public byte[] xor( byte[] data)
     	   }
        }
 ```
+![이미지](https://github.com/shin930829/image/tree/master/img/41.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/42.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/43.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/44.GIF)
+![이미지](https://github.com/shin930829/image/tree/master/img/45.GIF)
+![이미지](https://github.com/shin930829/image/tree/master/img/46.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/47.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/48.gif)
+![이미지](https://github.com/shin930829/image/tree/master/img/49.gif)
